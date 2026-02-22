@@ -9,4 +9,10 @@ import { RouterOutlet } from '@angular/router';
 })
 export class App {
   protected readonly title = signal('book-shop-ang');
+  name="Abhishek anand"
+
+  changeNAme(){
+    this.name='Abhi'
+    // this is too show typescript
+  }
 }
